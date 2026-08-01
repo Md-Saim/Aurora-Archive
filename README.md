@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Md-Saim/Aurora-Archive/main/build/icon.ico" width="128" alt="Aurora Archive Logo">
+  <img src="build/icon.ico" width="128" alt="Aurora Archive Logo">
   <h1>🌌 Aurora Archive</h1>
   <p><strong>A blazing fast, ultra-lightweight native Windows file archiver.</strong></p>
 </div>
