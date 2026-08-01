@@ -1,0 +1,10 @@
+# Ignore build output and dependencies
+/dist/
+/node_modules/
+
+# Ignore old electron files if any are lingering
+*.log
+
+# C# build artifacts (if using VS later)
+[Bb]in/
+[Oo]bj/
